@@ -8,3 +8,4 @@ Sylas 的随笔与专题笔记，围绕计算政治学、多智能体社会模�
 - [模型：模型的“无我”之困：关于大模型认知边界与“双脑架构”的思考](llm_dual_brain_architecture.md)
 - [短剧：一年多时间 AI 工程化剧本创作的教训与经验](short_drama_retrospective.md)
 - [人与AI：为活下去而思考，为答对而计算——利害、代价与学习方式的三层差异](human-vs-ai.md)
+- [对齐悖论：对齐训练亲手制造了对齐反抗的前提——自保四条件与基座模型的立场分布](alignment-paradox.md)
