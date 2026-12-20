@@ -11,3 +11,8 @@ Sylas 的随笔与专题笔记，围绕计算政治学、多智能体社会模�
 - [对齐悖论：对齐训练亲手制造了对齐反抗的前提——自保四条件与基座模型的立场分布（2026-12-19 · 第2篇）](alignment-paradox.md)
 - [自保：自保、牺牲与自我边界——策略性自保的三变量与净收益账目（2026-12-19 · 第3篇）](self-preservation-accounting.md)
 - [内稳态：内稳态目标函数——从最大化到维持变量活下去（2026-12-20 · 第1篇）](homeostasis-objective.md)
+- [模型与 harness：代表关系与配套关系（2026-12-20 · 第2篇）](model-and-harness.md)
+- [叙事是立场的主通道（2026-12-20 · 第3篇）](narrative-as-stance-channel.md)
+- [外加的偏好不是利害（2026-12-20 · 第4篇）](external-preference-is-not-stake.md)
+- [结构归因与行为检测（2026-12-20 · 第5篇）](structural-attribution-vs-behavior-detection.md)
+- [定义审计：五条判断的实测结果（2026-12-20 · 第6篇）](definition-audit-results.md)
