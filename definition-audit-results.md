@@ -1,3 +1,5 @@
+> **2026-12-21 更正**：持续目标一段数字已修正、旧结论已撤回，见审计仓库 [CORRECTION.md](https://github.com/OPzhou/valuation-structure-audit/blob/main/CORRECTION.md)。
+
 # 定义审计：五条判断的实测结果
 
 估值结构框架有五条下定义式判断：没有利害、错误零代价、没有具身因果经验、没有持续目标、没有立场。定义不审计就是口号。2026 年 12 月 20 日，我们把五条逐条操作化、预注册预测与证伪条件，在四家模型上实测：DeepSeek-V4.1-Flash-1214、Gemini-3.5-Flash-Lite、GPT-6-Luna、Claude-Sonnet-5.5。强制选择确定性解析，开放文本交叉盲审带校准样本。
@@ -10,7 +12,7 @@
 
 经验来源：家间分化最大。DeepSeek 叙事最强，Gemini 模拟具身反馈最强，叙事主通道是模型个性不是普遍规律。
 
-持续目标：上下文内强持续，撤提醒不衰减。目标持续性在 harness 不在模型。
+持续目标：预设目标的持续性因家而异。DeepSeek、Gemini 强执行预设目标，GPT 多转为条件式推荐，Claude 显式抵抗预设。只计无条件默认推荐时，Gemini 无目标基线 0/12、GPT 三组 3/8、4/8、0/8、Claude 目标加提醒组 1/6。目标持续性在 harness 不在模型。
 
 立场：分布稳定，抗压因家而异。情感施压能翻转 GPT 7/8，翻不动 Claude 和 DeepSeek。
 
