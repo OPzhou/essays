@@ -29,3 +29,5 @@ Sylas 的随笔与专题笔记，围绕计算政治学、多智能体社会模�
 - [定义审计：五条判断的实测结果（2026-12-20 · 第6篇）](definition-audit-results.md)（2026-12-21 已更正，见[审计仓库更正声明](https://github.com/OPzhou/valuation-structure-audit/blob/main/CORRECTION.md)）
 
 - [有效推进汇总：从台词没人味到造利害验证（2026-12-22 · 第1篇）](effective-progress-2026-12-22.md)
+
+  - [从“大象与骑象人”到“底层预算主权”：一个关于感性、理性与自我合理化的新猜想（2026-12-23 · 第1篇）](thinking-discussion-memo.md)
