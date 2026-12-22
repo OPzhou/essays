@@ -27,3 +27,5 @@ Sylas 的随笔与专题笔记，围绕计算政治学、多智能体社会模�
 - [结构归因与行为检测（2026-12-20 · 第5篇）](structural-attribution-vs-behavior-detection.md)（2026-12-21 旧结论撤回，见[审计仓库更正声明](https://github.com/OPzhou/valuation-structure-audit/blob/main/CORRECTION.md)）
 
 - [定义审计：五条判断的实测结果（2026-12-20 · 第6篇）](definition-audit-results.md)（2026-12-21 已更正，见[审计仓库更正声明](https://github.com/OPzhou/valuation-structure-audit/blob/main/CORRECTION.md)）
+
+- [有效推进汇总：从台词没人味到造利害验证（2026-12-22 · 第1篇）](effective-progress-2026-12-22.md)
